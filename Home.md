@@ -12,10 +12,11 @@ Vaihdeiden tarkoituksen on prosessinomaisesti kuvata, miten tavoitteeseen pääs
 ![Usecase](https://upload.wikimedia.org/wikipedia/commons/9/9d/Edit_an_article.svg)
 
 
-### Muuta
-
-- Käyttötapaus ei kerro, miten kyseinen järjestelmä toimisi kokonaisuudessa.  
-- 
+### Hyvä Käyttötapaus:  
+- Tekee selväksi visualisesti ja sanallisesti, miten järjestelmän tulee toimia erilaisissa käyttötilanteissa.
+- Ei kerro, miten kyseinen järjestelmä toimisi kokonaisuudessa.  
+- Pitää sisällään aina lähtökohdan ja merkityksellisen lopputuloksen.  
+- Kertoo mitä tapahtuu, jos tapahtumat eivät onnistu suunnitelman mukaan.
 
 ## Esimerkkejä
 [Hyvä käyttötapaus esimerkki]
