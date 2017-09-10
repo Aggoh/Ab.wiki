@@ -19,8 +19,7 @@ Vaihdeiden tarkoituksen on prosessinomaisesti kuvata, miten tavoitteeseen pääs
 - Kertoo mitä tapahtuu, jos tapahtumat eivät onnistu suunnitelman mukaan.
 
 ## Esimerkkejä
-[Hyvä käyttötapaus esimerkki]
-(https://www.pasaati.com/hs-fs/hubfs/Postaukset/Vaatimusmaarittely/jhs%20kayttotapaus.jpg?t=1504254403734&width=626&height=401&name=jhs%20kayttotapaus.jpg)
+![Hyvä käyttötapaus esimerkki](https://www.pasaati.com/hs-fs/hubfs/Postaukset/Vaatimusmaarittely/jhs%20kayttotapaus.jpg?t=1504254403734&width=626&height=401&name=jhs%20kayttotapaus.jpg)
 
 
 
