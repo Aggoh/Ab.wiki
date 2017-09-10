@@ -6,12 +6,12 @@ Kuvauksen kirjoitti: Aaro Lyytinen, K7182
 
 Läpimenoaika on tarvittava aika, jota tarvitaan prosessin aloituksesta sen päättämiseen asti.
 
-[Lead time](https://en.wikipedia.org/wiki/Lead_time#/media/File:OLT_Definitions.jpg)
+![Lead time](https://en.wikipedia.org/wiki/Lead_time#/media/File:OLT_Definitions.jpg)
 
 
 ## Esimerkkejä
 Video
-![Hyvä käyttötapaus esimerkki](https://www.youtube.com/watch?v=bV3OI_T3VRs)
+[Video läpimenoajasta](https://www.youtube.com/watch?v=bV3OI_T3VRs)
 )
 ## Lähteitä liittyen aiheeseen
 
