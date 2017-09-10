@@ -16,26 +16,9 @@ Vaihdeiden tarkoituksen on prosessinomaisesti kuvata, miten tavoitteeseen pääs
 
 Käyttötapaus ei kerro, miten kyseinen järjestelmä toimisi kokonaisuudessa.
 
-### Sitä sun tätä
-
-Vivamus lobortis augue at erat ullamcorper maximus. Etiam sit amet augue nec neque porttitor blandit eget ut sem.Vivamus lobortis augue at erat ullamcorper maximus. Etiam sit amet augue nec neque porttitor blandit eget ut sem.
-
 ## Esimerkkejä
-![Hyvä käyttötapaus esimerkki]
-(https://www.pasaati.com/hs-fs/hubfs/Postaukset/Vaatimusmaarittely/jhs%20kayttotapaus.jpg?t=1504254403734&width=626&height=401&name=jhs%20kayttotapaus.jpg
-)
-## Lähteitä liittyen aiheeseen
-
-Mitä lähteitä löysit liittyen annettuun aiheeseen/käsitteeseen?
-
-* Fusce tincidunt quis mauris cursus vulputate. 
-* In tellus libero, sollicitudin nec volutpat a, 
-* bibendum ac nisi. Morbi eget est est. Vivamus non dignissim nisi, quis tempor magna. Pellentesque sollicitudin hendrerit neque, in molestie sapien porttitor aliquam. Pellentesque facilisis tellus ligula, ut egestas eros commodo ut. Nulla facilisi.
+[Hyvä käyttötapaus esimerkki]
+(https://www.pasaati.com/hs-fs/hubfs/Postaukset/Vaatimusmaarittely/jhs%20kayttotapaus.jpg?t=1504254403734&width=626&height=401&name=jhs%20kayttotapaus.jpg)
 
 
-## Linkit wikin muihin sivuihin
 
-Listaa tähän sivut repositorion sisältä, jotka liittyvät kuvaamaasi käsitteeseen/aiheeseen
-
-* [Etsi tähän linkki toiseen wikin sisällä olevaan sivuun, joka liittyy oleellisesti omaan aiheeseesi]()
-* [Etsi tähän linkki toiseen wikin sisällä olevaan sivuun, joka liittyy oleellisesti omaan aiheeseesi]() https://www.pasaati.com/hs-fs/hubfs/Postaukset/Vaatimusmaarittely/jhs%20kayttotapaus.jpg?t=1504254403734&width=626&height=401&name=jhs%20kayttotapaus.jpg
