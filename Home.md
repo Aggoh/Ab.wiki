@@ -14,7 +14,8 @@ Vaihdeiden tarkoituksen on prosessinomaisesti kuvata, miten tavoitteeseen pääs
 
 ### Muuta
 
-Käyttötapaus ei kerro, miten kyseinen järjestelmä toimisi kokonaisuudessa.
+- Käyttötapaus ei kerro, miten kyseinen järjestelmä toimisi kokonaisuudessa.  
+- 
 
 ## Esimerkkejä
 [Hyvä käyttötapaus esimerkki]
