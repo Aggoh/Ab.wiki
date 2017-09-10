@@ -7,7 +7,6 @@ Kuvauksen kirjoitti: Aaro Lyytinen, K7182
 Läpimenoaika on tarvittava aika, jota tarvitaan prosessin aloituksesta sen päättämiseen asti.
 
 ![Lead time](https://upload.wikimedia.org/wikipedia/commons/4/48/OLT_Definitions.jpg)
-(https://en.wikipedia.org/wiki/File:OLT_Definitions.jpg)
 
 
 ## Esimerkkejä
