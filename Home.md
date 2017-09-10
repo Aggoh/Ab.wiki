@@ -12,5 +12,4 @@ L채pimenoaika on tarvittava aika, jota tarvitaan prosessin aloituksesta sen p채�
 ## Esimerkkej채
 Video
 [Video l채pimenoajasta](https://www.youtube.com/watch?v=bV3OI_T3VRs)
-)
 ## L채hteit채 liittyen aiheeseen
